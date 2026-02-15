@@ -3,8 +3,6 @@
 # ─── NIBU B JOHN ───
 **SCALING SYSTEMS • APPLYING AI • SHIPPING PRODUCTION SOFTWARE**
 
-<br>
-
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=24&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=WEB+AND+APP+DEVELOPER;Building+Scalable+Infrastructures;AUTOMATING+WORKFLOWS;Designing+Resilient+Backends" />
 </a>
